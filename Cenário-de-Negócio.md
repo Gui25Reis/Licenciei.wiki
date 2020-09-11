@@ -38,11 +38,17 @@ Empresas que procuram vender seu produto através de uma assinatura
 
 ## 4) Identifique as informações de entrada e saída de cada atividade de negócio
 
-### Atualizar dados de um produto
-![Atualizar dados de um produto](https://imgur.com/x8QnEWG.png)
-
-### Registrar um produto
-![Registrar um produto](https://imgur.com/hT4feFs.png)
+### Cadastrar
+![Cadastrar](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Cadastro%20geral.png?raw=true)
 
 ### Comprar
-![Compra](https://imgur.com/0Z2p5JQ.png)
+![Comprar](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Usuario%20-%20Compra.png?raw=true)
+
+### Atualizar licença
+![Atualizar licença](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Att%20Licen%C3%A7a.png?raw=true)
+
+### Atualizar dados de um produto
+![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto.png?raw=true)
+
+### Registrar um produto
+![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Registrar%20Produto.png?raw=true)
