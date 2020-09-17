@@ -7,6 +7,7 @@ Usuários que buscam uma licença para o uso de programas, como por exemplo uma 
 ## 2) Definir as fronteiras do negócio a ser modelado. Definir quem e o que pode ter interação com o negócio
 
 Usuário
+
 Empresas que procuram vender seu produto através de uma assinatura
 
 
