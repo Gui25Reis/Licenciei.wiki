@@ -1,6 +1,7 @@
 ## 1. Definir com o Grupo o caso de uso que ficará sob responsabilidade de cada membro do Grupo. Escolher casos de uso que tenha relação com a parte principal do negócio (ou seja que agregue um valor ao negócio).
 
 * Eduardo Benitez de Siqueira - 31916661 - Compra
+* Guilherme Santiago Reis - 31920918 - Atualizar dados de um produto
 
 ## 3. Esquematize como seria a interação entre o ator(es) envolvido(s) e o caso de uso. Faça um rascunho no papel dessa interação, quais são as coisas que devem acontecer para que o Ator(es) atinjam a meta de negócio 
 
