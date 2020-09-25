@@ -49,7 +49,10 @@ Empresas que procuram vender seu produto através de uma assinatura
 ![Atualizar licença](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Att%20Licen%C3%A7a.png?raw=true)
 
 ### Atualizar dados de um produto
-![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto.png?raw=true)
+![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto1.png?raw=true)
+
+### Remover um produto
+![Remover um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto2.png?raw=true)
 
 ### Registrar um produto
 ![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Registrar%20Produto.png?raw=true)
