@@ -18,7 +18,7 @@ Empresa: Busca anunciar seus produtos para os usuários
 
 ## 5) Desenhe o diagrama de casos de uso, sendo que cada processo é um candidato a uso do sistema
 
-![Diagrama Casos de Uso](https://raw.githubusercontent.com/Gui25Reis/Licenciei/master/Diagramas/Caso%20de%20Uso.png)
+![Diagrama Casos de Uso](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Caso%20de%20Uso%202.png?raw=true)
 
 ## 6) Elabore um dicionário de dados que descreva resumidamente os atores e os usos
 
