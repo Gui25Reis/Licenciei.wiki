@@ -40,19 +40,19 @@ Empresas que procuram vender seu produto através de uma assinatura
 ## 4) Identifique as informações de entrada e saída de cada atividade de negócio
 
 ### Cadastrar
-![Cadastrar](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Cadastro%20geral.png?raw=true)
+![Cadastrar](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_cadastro-geral/Cadastro%20geral.png)
 
 ### Comprar
-![Comprar](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Usuario%20-%20Compra.png?raw=true)
+![Comprar](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-compra/Usuario%20-%20Compra.png)
 
 ### Atualizar licença
-![Atualizar licença](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Att%20Licen%C3%A7a.png?raw=true)
+![Atualizar licença](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-att-licenca/Att%20Licen%C3%A7a.png)
 
 ### Atualizar dados de um produto
-![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto1.png?raw=true)
+![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%2002.png)
 
 ### Remover um produto
-![Remover um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Atualizar%20Produto2.png?raw=true)
+![Remover um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-del-produto/Empresa%20-%20Deletar%20Produto.png)
 
 ### Registrar um produto
-![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/Diagramas/Empresa%20-%20Registrar%20Produto.png?raw=true)
+![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-res-produto/Empresa%20-%20Registrar%20Produto.png)
