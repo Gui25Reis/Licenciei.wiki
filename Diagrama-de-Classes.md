@@ -7,7 +7,7 @@ Classe responsável por ambos atores do sistema (cliente e empresa)
 * Nome: Nome da pessoa ou da empresa responsável pelo perfil
 * Telefone: Telefone para contato
 * Pessoa: Tipo de pessoa (Física ou Jurídica)
-* Endereço: Endereço de cobrança e para 
+* Endereço: Endereço de cobrança
 * Email: Email para contato
 ###
 * setPessoa(): Atribui o tipo de pessoa ao cadastro
