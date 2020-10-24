@@ -1,4 +1,4 @@
-### 1. Especificação do processo de Atualização dos dados de um produto
+### Especificação do processo de Atualização dos dados de um produto
 
 * Aluno: Guilherme Santiago Reis - 31920918 - Atualizar dados de um produto
 
