@@ -58,7 +58,7 @@
 
 ------
 
-### Casos de Solicitação de Atualizar dados de um produto - Visão empresa
+### Casos de Solicitação de Atualizar dados de um produto - Visão da empresa
 
 <table>
     <tr>
