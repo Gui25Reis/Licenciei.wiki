@@ -1,7 +1,6 @@
 ### Especificação do processo de Compra
 
-* Eduardo Benitez de Siqueira - 31916661 - Compra
-* Guilherme Santiago Reis - 31920918 - Atualizar dados de um produto
+* Aluno: Eduardo Benitez de Siqueira - 31916661 - Compra
 
 ![BPMN - Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-compra/Usuario%20-%20Compra%20v2.png)
 
