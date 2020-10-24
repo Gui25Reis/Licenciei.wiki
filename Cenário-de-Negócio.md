@@ -51,4 +51,4 @@ Empresas que procuram vender seu produto através de uma assinatura
 ![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%20v2.png)
 
 ### Registrar um produto
-![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-res-produto/Empresa%20-%20Registrar%20Produto.png?)
+![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-res-produto/Empresa%20-%20Registrar%20Produto%20v2.png)
