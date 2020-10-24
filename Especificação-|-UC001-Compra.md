@@ -39,7 +39,7 @@
 
 <table>
     <tr>
-        <th colspan="2">Fluxo Alternativa - Passo 6 - Dados de pagamento inválidos</th>
+        <th colspan="2">Fluxo Alternativo - Passo 6 - Dados de pagamento inválidos</th>
     </tr>
     <tr>
         <th>Ações do Ator.</th>
