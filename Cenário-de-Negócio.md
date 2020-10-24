@@ -29,7 +29,6 @@ Empresas que procuram vender seu produto através de uma assinatura
   * Informações dos assinantes dos produto
 
 * Sistema
-  * Atualizar o banco de dados
   * Notifica (email) da compra efetuada
   * Notifica (email) o usuário que sua assinatura está para acabar (7 dias)
   * Notifica (email) a empresa que foi realizada uma venda
@@ -43,16 +42,13 @@ Empresas que procuram vender seu produto através de uma assinatura
 ![Cadastrar](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_cadastro-geral/Cadastro%20geral.png)
 
 ### Comprar
-![Comprar](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-compra/Usuario%20-%20Compra.png)
+![Comprar](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-compra/Usuario%20-%20Compra%20v2.png)
 
 ### Atualizar licença
 ![Atualizar licença](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-att-licenca/Att%20Licen%C3%A7a.png)
 
-### Atualizar dados de um produto
-![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%2002.png)
-
-### Remover um produto
-![Remover um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-del-produto/Empresa%20-%20Deletar%20Produto.png)
+### Atualizar um produto
+![Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%20v2.png)
 
 ### Registrar um produto
-![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-res-produto/Empresa%20-%20Registrar%20Produto.png)
+![Registrar um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-res-produto/Empresa%20-%20Registrar%20Produto.png?)
