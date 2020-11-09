@@ -10,7 +10,7 @@ Cliente busca por licenças disponíveis no site até achar uma que a interesse
 
 ## Página do produto
 Cliente então seleciona um produto, seleciona sua duração e adiciona ao carrinho
-![Página do Produto](https://github.com/Gui25Reis/Licenciei/blob/master/_imagens/Nome%20da%20Licen%C3%A7a.png)
+![Página do Produto](https://github.com/Gui25Reis/Licenciei/blob/master/_imagens/P%C3%A1gina%20do%20Produto.png)
 
 -------
 
