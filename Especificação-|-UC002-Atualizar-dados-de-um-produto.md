@@ -2,7 +2,7 @@
 
 * Aluno: Guilherme Santiago Reis - 31920918 - Atualizar dados de um produto
 
-![BPMN - Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%2002%20v2.png)
+![BPMN - Atualizar dados de um produto](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-uso/_empresa-att-produto/Empresa%20-%20Atualizar%20Produto%2002%20v2.png)
 
 ------
 
