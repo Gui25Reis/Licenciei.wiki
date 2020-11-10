@@ -2,7 +2,7 @@
 
 * Aluno: Eduardo Benitez de Siqueira - 31916661 - Compra
 
-![BPMN - Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas/_usuario-compra/Usuario%20-%20Compra%20v2.png)
+![BPMN - Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-uso/_usuario-compra/Usuario%20-%20Compra%20v2.png)
 
 ------
 
