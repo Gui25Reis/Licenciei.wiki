@@ -1,4 +1,4 @@
-# Protótipo | UC001 Compra
+# Protótipo | UC002 Atualizar dados de um produto
 Aluno: Guilherme Santiago Reis
 TIA: 31920918
 
