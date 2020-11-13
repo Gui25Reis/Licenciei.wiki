@@ -1,17 +1,17 @@
 ## 3) Identifique os atores envolvidos no cenário do negócio. Atores podem ser agentes, papeis corporativos, entidades parceiras, outros sistemas que fazem parte do contexto do cenário de negócio que o seu projeto está inserido
 
-Usuário: Cliente padrão que busca uma assinatura
+Comprador: Cliente padrão que busca uma assinatura
 
-Empresa: Busca anunciar seus produtos para os usuários
+Vendedor: Busca anunciar seus produtos para os usuários
 
 ## 4)  Para cada ator liste os processos  (atividades de mais alto nível - macro) que ele (ator) participa no cenário
 
-### Usuário:
+### Comprador:
 * Realizar pedido
 * Cancelar assinatura
 * Renovar assinatura
 
-### Empresa:
+### Vendedor:
 * Cadastrar produto
 * Atualizar produto
 * Remover produto
@@ -22,12 +22,12 @@ Empresa: Busca anunciar seus produtos para os usuários
 
 ## 6) Elabore um dicionário de dados que descreva resumidamente os atores e os usos
 
-### Usuário:
+### Comprador:
 * Realizar pedido: Busca um produto, seleciona o mesmo para comprar, seleciona a forma de pagamento, recebe a assinatura do produto
 * Cancelar assinatura: Cancela a assinatura de um produto previamente já obtido
 * Renovar assinatura: Renove a assinatura antes da mesma se esgotar, aumentando o prazo valido de uso do produto
 
-### Empresa:
+### Vendedor:
 * Cadastrar produto: Cadastrar um novo produto no site para os usuários comprarem
 * Atualizar produto: Atualiza as informações (como nome, valor e etc) de um produto previamente cadastrado
 * Remover produto: Remove um produto previamente já cadastrado do catalogo
