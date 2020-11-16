@@ -17,4 +17,4 @@ TIA: 31916661
 ------
 
 ## Diagrama de Sequência Inicial de Compra
-![Diagrama de Sequência Inicial de Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_Zimagens/Diagrama%20de%20Sequ%C3%AAncia%20Inicial%20-%20Compra.png)
+![Diagrama de Sequência Inicial de Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-sequencia/UC001%20-%20Diagrama%20de%20Sequ%C3%AAncia%20Inicial%20-%20Compra/Diagrama%20de%20Sequ%C3%AAncia%20Inicial%20-%20Compra.png)
