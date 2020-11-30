@@ -49,7 +49,7 @@
 
 <table>
     <tr>
-        <th colspan="2">Fluxo Alternativo - Passo 6 - Dados de pagamento inválidos</th>
+        <th colspan="2">Fluxo Alternativo - Passo 8 - Dados de pagamento inválidos</th>
     </tr>
     <tr>
         <th>Ações do Ator.</th>
@@ -83,7 +83,7 @@
     </tr>
     <tr>
         <td><b>Sumário</b></td>
-        <td>Cliente busca um produto e realiza a comrpa de uma assinatura</td>
+        <td>Cliente pesquisa por um produto e realiza a compra de uma licença</td>
     </tr>
     <tr>
         <td><b>Complexidade</b></td>
@@ -95,7 +95,7 @@
     </tr>
     <tr>
         <td><b>Pós-condição</b></td>
-        <td>Banco de dados é atualizade com informações da assinatura, email de compra e venda realizada são enviados</td>
+        <td>Banco de dados é atualizado com informações da assinatura, email de compra e venda realizada são enviados</td>
     </tr>
     <tr>
         <td><b>Pontos de Inclusão</b></td>
