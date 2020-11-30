@@ -2,7 +2,7 @@
 
 * Aluno: Eduardo Benitez de Siqueira - 31916661 - Compra
 
-![BPMN - Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-uso/_usuario-compra/Usuario%20-%20Compra%20v2.png)
+![BPMN - Compra](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-uso/_usuario-compra/Usuario%20-%20Compra%20v3.png)
 
 ------
 
@@ -17,19 +17,29 @@
         <th>Ações do Sistema.</th>
     </tr>
     <tr>
-        <td>1. Cliente busca por licença.</td>
-        <td>2. Sistema retorna lista de produtos pertinentes a busca feita pelo usuário.</td>
+        <td>1. Cliente pesquisa por licença.</td>
+        <td>2. Sistema retorna lista de licenças pertinentes a busca feita pelo usuário.</td>
     </tr>
     <tr>
-        <td>3. Cliente solicita compra da licença.</td>
-        <td>4. Sistema pede pelos dados de pagamento.</td>
+        <td>3. Cliente solicita detalhes da licença.</td>
+        <td>4. Sistema exibe página com mais detalhes da licença.</td>
     </tr>
     <tr>
-        <td rowspan="2">5. Cliente insere dados de pagamento.</td>
-        <td>6. Sistema valida os dados.</td>
+        <td>5. Cliente adiciona licença ao carrinho.</td>
+        <td rowspan="2">7. Sistema exibe página de pagamento</td>
     </tr>
     <tr>
-        <td>7. Sistema envia email para o comprador e para o vendedor sobre a compra/venda.</td>
+        <td>6. Cliente finaliza pedido.</td>
+    </tr>
+    <tr>
+        <td rowspan="3">8. Cliente insere dados de pagamento.</td>
+        <td>9. Sistema valida os dados.</td>
+    </tr>
+    <tr>
+        <td>10. Sistema atualiza o banco de dados com as informações da assinatura.</td>
+    </tr>
+    <tr>
+        <td>11. Sistema envia email para o comprador e para o comprador e para o vendedor sobre a compra/venda.</td>
     </tr>
 </table>
 
@@ -47,10 +57,10 @@
     </tr>
     <tr>
         <td rowspan="2"></td>
-        <td>7. Sistema exibe mensagem informando que os dados inseridos são inválidos.</td>
+        <td>10. Sistema exibe mensagem informando que os dados inseridos são inválidos.</td>
     </tr>
     <tr>
-        <td>8. Retorna para a página de inserir dados de pagamento.</td>
+        <td>11. Retorna para a página de inserir dados de pagamento.</td>
     </tr>
 </table>
 
