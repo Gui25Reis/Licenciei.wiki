@@ -1,5 +1,5 @@
 # Diagrama
-![Diagrama de Classes](https://github.com/Gui25Reis/Licenciei/blob/master/_diagramas-de-classe/_diagrama_04/diagrama-COM-metodos-OK.png)
+![Diagrama de Classes](https://github.com/Gui25Reis/Licenciei/blob/master/Arquivos/_diagramas-de-classe/diagrama-COM-metodos-OK.png)
 
 # Dicionário
 ### Classe Usuário
@@ -57,5 +57,30 @@ Classe responsável pelo pagamento
 * num_Cartao: Número do cartão
 * data_Venc: Data de vencimento do cartão
 * cod_Seg: Código de segurança do cartão
+
+<br/><br/><br/>
+
+# Enunciado - Atividade 06
+
+01. Construa o diagrama de classes de domínio utilizando as técnicas estudadas. Se for
+necessário, utilize o material de apoio.
+
+02. Análise os Diagrama de Casos de Uso, as Descrições de Cenário do Seu Caso de Uso 
+(especificações) e elabore o modelo de classes de domínio com atributos relevantes para cada 
+classe.
+
+03. Utilize a semântica das associações adequadas e complete as classes com atributos relevantes.
+
+04. Defina as multiplicidades das associações. Se achar necessário, nomeia-as.
+
+05. Revise o diagrama de classes de domínio com relação ao seu negócio e às especificações.
+
+06. Elabore um dicionário de dados que descreva resumidamente a identidade conceitual de cada 
+classe. Esse dicionário pode ser derivado dos dicionários já criados até o momento, atentando-se ao 
+contexto do Diagrama de Classes de Domínio
+
+07. Publique os artefatos gerados na WIKI Faz parte da nota de Projeto da N1.
+
+Tarefa em Grupo do Projeto (lembre de identificar os componentes do grupo na entrega).
 
 
