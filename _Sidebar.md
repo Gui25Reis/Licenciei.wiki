@@ -1,4 +1,4 @@
-# Licencie
+# Licenciei
   - [Home](https://github.com/Gui25Reis/Licenciei/wiki)
   - [Equipe](https://github.com/Gui25Reis/Licenciei/wiki/Equipe)
   - [Vídeo explicativo](https://github.com/Gui25Reis/Licenciei/wiki/V%C3%ADdeo-Explicativo)
